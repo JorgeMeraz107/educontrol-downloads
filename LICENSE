@@ -1,0 +1,54 @@
+LICENCIA DE SOFTWARE PROPIETARIO
+
+EduControl — Sistema de control de asistencia escolar
+
+Copyright © 2026 JMDev. Todos los derechos reservados.
+
+1. TITULARIDAD
+El software EduControl, incluido su código fuente, código objeto, diseño,
+interfaz, documentación, logotipos y cualquier material asociado (en adelante,
+"el Software"), es propiedad exclusiva de JMDev y está protegido por las leyes
+de propiedad intelectual aplicables y por los tratados internacionales.
+
+2. LICENCIA DE USO
+JMDev concede al usuario final una licencia limitada, no exclusiva, no
+transferible y revocable para instalar y utilizar el Software con el único fin
+de gestionar la asistencia de sus propios estudiantes. Esta licencia no
+incluye derechos de propiedad sobre el Software.
+
+3. RESTRICCIONES
+Queda expresamente prohibido, sin autorización previa y por escrito de JMDev:
+   a) Copiar, reproducir, distribuir, publicar, vender, alquilar, sublicenciar
+      o poner a disposición de terceros el Software o cualquier parte de él.
+   b) Modificar, adaptar, traducir o crear obras derivadas del Software.
+   c) Realizar ingeniería inversa, descompilar o desensamblar el Software,
+      salvo en la medida en que la ley aplicable lo permita expresamente.
+   d) Eliminar, ocultar o alterar los avisos de autoría, licencia o marca.
+   e) Utilizar el Software para fines ilícitos o para vulnerar derechos de
+      terceros.
+
+4. DATOS DEL USUARIO
+El Software se ejecuta localmente. Los datos introducidos por el usuario son
+de su exclusiva responsabilidad y permanecen en el equipo del usuario, salvo
+que este decida exportarlos o respaldarlos. El usuario debe contar con las
+autorizaciones necesarias para tratar datos de estudiantes conforme a la
+normativa aplicable.
+
+5. GARANTÍA Y RESPONSABILIDAD
+El Software se proporciona "TAL CUAL", sin garantías de ningún tipo, expresas
+o implícitas. En la máxima medida permitida por la ley, JMDev no será
+responsable por daños directos, indirectos, incidentales o consecuentes
+derivados del uso o de la imposibilidad de uso del Software, incluida la
+pérdida de datos.
+
+6. TERMINACIÓN
+Esta licencia se extingue automáticamente si el usuario incumple cualquiera de
+sus condiciones. En tal caso, el usuario deberá desinstalar el Software y
+destruir todas las copias en su poder.
+
+7. LEY APLICABLE
+Esta licencia se rige por las leyes de la República de Honduras. Cualquier
+controversia se someterá a los tribunales competentes de dicho país.
+
+Para solicitar autorizaciones o aclaraciones, utilice los canales oficiales
+del repositorio del proyecto.

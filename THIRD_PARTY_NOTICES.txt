@@ -1,0 +1,35 @@
+AVISOS DE SOFTWARE DE TERCEROS
+EduControl 1.0.0
+
+EduControl se distribuye con los siguientes componentes de terceros. Los
+textos completos de las licencias se incluyen junto a la aplicación, en la
+carpeta resources/licenses del instalador.
+
+1. Electron
+   Copyright (c) Electron contributors
+   Copyright (c) 2013-2020 GitHub Inc.
+   Licencia: MIT.
+   Texto completo: LICENSE.electron.txt
+
+2. Chromium
+   Copyright (c) The Chromium Authors.
+   Licencia: BSD de 3 cláusulas y otras licencias de código abierto.
+   Texto completo: LICENSES.chromium.html
+
+3. Fuentes Inter y Nunito
+   Inter: Copyright 2016 The Inter Project Authors
+   (https://github.com/rsms/inter)
+   Nunito: Copyright 2014 The Nunito Project Authors
+   (https://github.com/googlefonts/nunito)
+   Licencia: SIL Open Font License, versión 1.1.
+   Texto completo: licenses/Inter-OFL-1.1.txt y licenses/Nunito-OFL-1.1.txt
+
+4. JSZip
+   Copyright (c) 2009-2016 Stuart Knightley, David Duponchel,
+   Franz Buchinger, António Afonso.
+   Licencia: MIT (o GPLv3, a elección).
+   Texto completo: licenses/JSZip.txt
+
+EduControl no reclama derechos de propiedad sobre estos componentes. Las
+licencias anteriores se aplican únicamente a los componentes indicados y no
+modifican la licencia propietaria de EduControl.
