@@ -54,10 +54,10 @@ oficial y verifica el hash SHA-256 publicado en la versión correspondiente.
 
 ## Verificación del instalador
 
-SHA-256 de `EduControl-Setup.exe` (versión 1.0.0):
+SHA-256 de `EduControl-Setup.exe` (versión 1.0.1):
 
 ```text
-E867D2A5CE0B7F8B9C4C12EE7EECB754771D45512A865A62946EDC84FD6A3087
+11372C78C62D03C1D976E63085BAA2EFB4C2D5064C7C5D6618E74846E094E52A
 ```
 
 En PowerShell puedes comprobarlo con:
